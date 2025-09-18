@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+
+
+.heading
+{
+    color: red;
+    font-style: normal;
+}
+.subheading
+{
+    color: darkred;
+    font-size: larger;
+
+}
+#resume
+{
+    text-align: center;
+    color: lightslategrey;
+}
+#resume:hover
+{
+    color: navy;
+}
+.bgcolor
+{
+    background-color: azure;
+}
+.bgcolor:hover
+{
+    background-color: aqua;
+}             
